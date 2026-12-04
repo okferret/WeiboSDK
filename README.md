@@ -19,7 +19,7 @@
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/your-org/WeiboSDK.git", from: "1.0.0"),
+    .package(url: "https://github.com/okferret/WeiboSDK.git", from: "3.4.2"),
 ],
 targets: [
     .target(
@@ -32,7 +32,7 @@ targets: [
 ### 本地开发
 
 ```bash
-git clone <repo-url> WeiboSDK
+git clone https://github.com/okferret/WeiboSDK.git WeiboSDK
 cd WeiboSDK
 swift package describe
 ```
